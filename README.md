@@ -8,7 +8,7 @@
   - Member3           Group Member
   - Member4           Group Member
   - Member5           Group Member
-- **Figma Interactive Design & Prototype Link:** [https://www.figma.com/design/3WuWEDxoHWNJx58s86l88m/Untitled?node-id=0-1&t=YcCHXurjvqP5fIR6-1]
+- **Figma Interactive Design & Prototype Link:** https://www.figma.com/design/3WuWEDxoHWNJx58s86l88m/Untitled?node-id=0-1&t=YcCHXurjvqP5fIR6-1
 
 ## Screens Included
 1. **Multi-Role Login:** Role selector tabs (Admin, Teacher, Parent, Student) and authentication form.
