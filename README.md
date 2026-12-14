@@ -13,5 +13,6 @@
 ## Screens Included
 1. **Multi-Role Login:** Role selector tabs (Admin, Teacher, Parent, Student) and authentication form.
 2. **Admin Enrollment & Fee Module:** Student registration form with auto-generated Student ID, document upload box, and tuition fee management table.
-3. **Teacher Control Dashboard:** Daily attendance checklist (Present/Absent/Tardy toggles), gradebook marks input, and behavioral note alert box.
-4. **Parent & Student Portal:** Live GPA & attendance overview, school notice board, and direct teacher chat interface.
+3. **Admin Teacher Management:** Teacher registration, subject/class assignment, and login credential management.
+4. **Teacher Control Dashboard:** Daily attendance checklist (Present/Absent/Tardy toggles), gradebook marks input, and behavioral note alert box.
+5. **Parent & Student Portal:** Live GPA & attendance overview, school notice board, and direct teacher chat interface.
