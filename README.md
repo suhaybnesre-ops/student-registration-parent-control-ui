@@ -2,7 +2,7 @@ Student Registration & Parent-Teacher Control System (UI/UX Design)
 
 • Project Topic: Student Registration & Parent-Teacher Control System
 • Design Tool: Figma (UI Design & Interactive Prototyping)
-• Figma Interactive Design & Prototype Link: View Interactive Figma Prototype
+• Figma Interactive Design & Prototype Link: [View Interactive Figma Prototype](https://figma.com)
 
 Screens & Modules Included
 
